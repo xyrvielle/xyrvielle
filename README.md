@@ -10,5 +10,5 @@
 ʙᴀꜱɪᴄ ᴅɴɪ . 15- ɪᴡᴄ . ꜱʜɪᴘꜱ ᴀɴᴅ ʀᴏʟᴇᴘʟᴀʏ ᴅɴɪᴜꜰ.
 <br>
 <br>
-PLS TELL ME IM NOT THE ONLY ONE WHOSE TWST EN WON'T OPEN :(
+ᴘʟꜱ ᴛᴇʟʟ ᴍᴇ ɪᴍ ɴᴏᴛ ᴛʜᴇ ᴏɴʟʏ ᴏɴᴇ ᴡʜᴏꜱᴇ ᴛᴡꜱᴛ ᴇɴ ᴡᴏɴ'ᴛ ᴏᴘᴇɴ :(
 </p>
